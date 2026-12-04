@@ -1,0 +1,9 @@
+# Video siap (terlalu besar untuk git)
+out/
+node_modules/
+__pycache__/
+*.pyc
+projects/**/.hyperframes/
+projects/**/renders/
+projects/**/snaps/
+.env
